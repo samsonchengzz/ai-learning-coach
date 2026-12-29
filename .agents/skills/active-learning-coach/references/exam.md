@@ -23,7 +23,7 @@
 
 ## 互动复习页与复盘
 
-仅用户要求时制作。目录 G 为本 Skill 下的 `vendor/study-guide`，内含原版 MIT 引擎与构建工具。先读 [内容规范](../vendor/study-guide/references/content-standard.md)、[题库规范](../vendor/study-guide/references/question-bank.md)、[数据格式](../vendor/study-guide/references/data-format.md)。无需安装其他 Agent。新建页面先在独立草稿中制作一个代表性模块让用户看效果，确认后再做其余部分。
+仅用户要求时制作。没有可用的 Python、命令权限或写权限时，提供一节可复制的 Markdown 复习样例并在聊天中逐题练习，不承诺网页或自动计时。目录 G 为本 Skill 下的 `vendor/study-guide`，内含原版 MIT 引擎与构建工具。先读 [内容规范](../vendor/study-guide/references/content-standard.md)、[题库规范](../vendor/study-guide/references/question-bank.md)、[数据格式](../vendor/study-guide/references/data-format.md)。无需安装其他 Agent。新建页面先在独立草稿中制作一个代表性模块让用户看效果，确认后再做其余部分。
 
 1. 新目录可用 `python3 -B "$G/scripts/build.py" --init "$COURSE"` 初始化。替换全部虚构示例题、章节和配置，禁止混入用户课程。复用已有目录时不重新初始化。每次考试唯一 storageKey，开始学习后保持它、已答题 ID 与选项原顺序不变。
 2. 按讲次写来源、具体例子、通俗解释、易错点和练习。练习逐项解析，简答按步骤评分。模考独立题池，题型、权重和时间有依据。题池不够就不启用该模块。不要把用户资料公开发布。
